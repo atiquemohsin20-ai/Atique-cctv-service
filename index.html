@@ -13,9 +13,9 @@ header{background:linear-gradient(125deg,#071b35,#104b87);color:#fff;padding:22p
 nav{max-width:1080px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:14px}.brand{font-weight:800;letter-spacing:.4px;font-size:19px}.navlink{color:#fff;text-decoration:none;font-weight:700}
 .hero{max-width:1080px;margin:48px auto 0;display:grid;grid-template-columns:1.35fr .65fr;gap:28px;align-items:center}.eyebrow{color:#75e5ef;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;font-size:12px}.hero h1{font-size:clamp(34px,6vw,56px);line-height:1.08;margin:12px 0}.hero p{color:#dce9f8;max-width:600px}.hero-card{background:#ffffff14;border:1px solid #ffffff30;border-radius:20px;padding:24px;text-align:center}.camera{font-size:68px}.hero-card strong{display:block;font-size:19px}.btn{display:inline-block;background:var(--cyan);color:#06223c;text-decoration:none;font-weight:800;padding:12px 18px;border-radius:10px;margin-top:10px;border:0;cursor:pointer;font-size:15px}
 main{max-width:1080px;margin:-28px auto 40px;padding:0 16px}.panel{background:#fff;border-radius:18px;padding:25px;margin:18px 0;box-shadow:0 8px 28px #102b4e0c}.section-head{text-align:center;margin-bottom:22px}.section-head h2{margin:0;color:var(--navy);font-size:28px}.section-head p{margin:6px 0;color:var(--muted)}.services{display:grid;grid-template-columns:repeat(3,1fr);gap:13px}.service{background:#f1f7ff;border:1px solid #e0ebf8;border-radius:13px;padding:17px}.service .ico{font-size:27px}.service h3{font-size:16px;margin:7px 0 3px}.service p{font-size:13px;color:var(--muted);margin:0}
-.booking-grid{display:grid;grid-template-columns:1fr .8fr;gap:24px;align-items:start}label{display:block;font-weight:700;font-size:14px;margin:10px 0 5px}input,select,textarea{display:block;width:100%;padding:12px;border:1px solid #ccd7e5;border-radius:9px;font:inherit;background:#fff;color:var(--ink)}input:focus,select:focus,textarea:focus{outline:2px solid #9bd9f1;border-color:var(--blue)}.submit{width:100%;background:var(--blue);color:#fff;margin-top:14px}.info{background:#edf7fc;border-radius:14px;padding:20px}.info h3{margin-top:0}.info a{color:var(--blue);font-weight:700}.note{font-size:12px;color:var(--muted)}footer{background:var(--navy);color:#dce9f8;text-align:center;padding:24px 16px}footer strong{color:#fff}
-@media(max-width:720px){.hero{grid-template-columns:1fr;margin-top:34px}.hero-card{display:none}.services{grid-template-columns:repeat(2,1fr)}.booking-grid{grid-template-columns:1fr}.panel{padding:19px}.navlink{font-size:13px}}
-@media(max-width:390px){.services{grid-template-columns:1fr}}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.product{overflow:hidden;border:1px solid #e1eaf4;border-radius:13px;background:#fff}.product img{display:block;width:100%;height:190px;object-fit:contain;background:#f7f9fc;padding:10px}.product div{padding:12px 14px}.product h3{font-size:16px;margin:0 0 4px}.product p{font-size:12px;color:var(--muted);margin:0}.booking-grid{display:grid;grid-template-columns:1fr .8fr;gap:24px;align-items:start}label{display:block;font-weight:700;font-size:14px;margin:10px 0 5px}input,select,textarea{display:block;width:100%;padding:12px;border:1px solid #ccd7e5;border-radius:9px;font:inherit;background:#fff;color:var(--ink)}input:focus,select:focus,textarea:focus{outline:2px solid #9bd9f1;border-color:var(--blue)}.submit{width:100%;background:var(--blue);color:#fff;margin-top:14px}.info{background:#edf7fc;border-radius:14px;padding:20px}.info h3{margin-top:0}.info a{color:var(--blue);font-weight:700}.note{font-size:12px;color:var(--muted)}footer{background:var(--navy);color:#dce9f8;text-align:center;padding:24px 16px}footer strong{color:#fff}
+@media(max-width:720px){.gallery{grid-template-columns:repeat(2,1fr)}.product img{height:155px}.hero{grid-template-columns:1fr;margin-top:34px}.hero-card{display:none}.services{grid-template-columns:repeat(2,1fr)}.booking-grid{grid-template-columns:1fr}.panel{padding:19px}.navlink{font-size:13px}}
+@media(max-width:390px){.services,.gallery{grid-template-columns:1fr}.product img{height:190px}}
 </style>
 </head>
 <body>
@@ -34,8 +34,17 @@ main{max-width:1080px;margin:-28px auto 40px;padding:0 16px}.panel{background:#f
 <div class="service"><div class="ico">📶</div><h3>WiFi Installation</h3><p>राउटर और WiFi सेटअप</p></div>
 <div class="service"><div class="ico">🔋</div><h3>Inverter Installation</h3><p>इन्वर्टर इंस्टॉलेशन सेवा</p></div>
 <div class="service"><div class="ico">💡</div><h3>Electrical Wiring</h3><p>इलेक्ट्रिकल वायरिंग का काम</p></div>
-<div class="service"><div class="ico">🛠️</div><h3>Repair & Maintenance</h3><p>रिपेयर और मेंटेनेंस</p></div>\n<div class="service"><div class="ico">🔐</div><h3>DVR Password Reset</h3><p>DVR पासवर्ड रीसेट सहायता</p></div>
+<div class="service"><div class="ico">🛠️</div><h3>Repair & Maintenance</h3><p>रिपेयर और मेंटेनेंस</p></div>
+<div class="service"><div class="ico">🔐</div><h3>DVR Password Reset</h3><p>DVR पासवर्ड रीसेट सहायता</p></div>
 </div></section>
+<section class="panel" id="products"><div class="section-head"><h2>हमारा पूरा सामान देखें</h2><p>सिंगल कैमरा से लेकर पूरे CCTV सेटअप तक — सभी सामान एक जगह</p></div>
+<div class="gallery">
+<article class="product"><img src="https://rukminim1.flixcart.com/image/832/832/kmwcuq80/home-security-camera/3/s/e/cp-unc-da21pl3-indoor-security-camera-cp-plus-original-imagfp44p7bmtdky.jpeg?q=70" alt="CP PLUS single dome CCTV camera" loading="lazy"><div><h3>CP PLUS सिंगल डोम कैमरा</h3><p>अलग-अलग मॉडल और कैमरा विकल्प उपलब्ध।</p></div></article>
+<article class="product"><img src="https://viewtronics.in/img/p/5/4/54.jpg" alt="CP PLUS complete CCTV kit with cameras and accessories" loading="lazy"><div><h3>CP PLUS पूरा CCTV सेटअप</h3><p>कैमरा, DVR, हार्ड डिस्क, पावर सप्लाई, केबल और कनेक्टर।</p></div></article>
+<article class="product"><img src="https://www.grcctvsolutions.com/blog_images/everything-you-need-to-install-a-cctv-camera-system--1781859726.png" alt="CCTV installation essentials including camera DVR cable power supply hard drive and monitor" loading="lazy"><div><h3>CCTV के जरूरी सामान</h3><p>DVR/NVR, केबल, पावर सप्लाई, हार्ड डिस्क और मॉनिटर।</p></div></article>
+<article class="product"><img src="https://cdn.moglix.com/p/sfaqEZvxZalBi-xxlarge.jpg" alt="Hikvision CCTV camera combo kit and accessories" loading="lazy"><div><h3>Hikvision कैमरा सेट</h3><p>डोम/बुलेट कैमरा और सेटअप के एक्सेसरीज़।</p></div></article>
+<article class="product"><img src="https://cdn.moglix.com/p/tul25Fadnkn7L-xxlarge.jpg" alt="CCTV combo kit with cameras recorder hard disk and cables" loading="lazy"><div><h3>मल्टी-कैमरा कॉम्बो किट</h3><p>घर, दुकान और ऑफिस के लिए अलग-अलग सेटअप।</p></div></article>
+</div><p class="note">फोटो उदाहरण के लिए हैं; वास्तविक मॉडल, ब्रांड, स्टॉक और कीमत WhatsApp पर पुष्टि करें।</p></section>
 <section class="panel" id="booking"><div class="section-head"><h2>Service Booking</h2><p>अपनी जानकारी भरें; WhatsApp में बुकिंग संदेश तैयार होगा।</p></div>
 <div class="booking-grid"><form id="bookingForm">
 <label for="name">आपका नाम</label><input id="name" name="name" autocomplete="name" required maxlength="80" placeholder="अपना नाम लिखें">
@@ -54,7 +63,12 @@ main{max-width:1080px;margin:-28px auto 40px;padding:0 16px}.panel{background:#f
 document.getElementById('bookingForm').addEventListener('submit',function(e){
  e.preventDefault();
  const v=id=>document.getElementById(id).value.trim();
- const message='NO 1 CCTV SERVICE - Booking Request\nName: '+v('name')+'\nPhone: '+v('phone')+'\nService: '+v('service')+'\nAddress: '+v('address')+'\nPreferred date: '+(v('date')||'Not specified');
+ const message='NO 1 CCTV SERVICE - Booking Request
+Name: '+v('name')+'
+Phone: '+v('phone')+'
+Service: '+v('service')+'
+Address: '+v('address')+'
+Preferred date: '+(v('date')||'Not specified');
  window.open('https://wa.me/919546141470?text='+encodeURIComponent(message),'_blank','noopener');
 });
 </script>
